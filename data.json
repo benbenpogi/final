@@ -30,6 +30,13 @@
                 }
             ],
             "posts": []
+        },
+        "asd": {
+            "profpic": "",
+            "email": "aquinogc.356.stud@cdd.edu.ph",
+            "password": "$2y$10$5bkt\/ok5qX3f6wPikUuCI.lzeuJDNVQabLwWp54VwMQM5kRxaRI6C",
+            "security_questions": [],
+            "posts": []
         }
     }
 }

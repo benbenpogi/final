@@ -1,0 +1,35 @@
+{
+    "users": {
+        "basibab": {
+            "profpic": "",
+            "email": "babsibab@gmail.com",
+            "password": "$2y$10$FHwODa6PNj0Ioq3AFT3h6e0ACObSFtBb8\/IoAJNh73tKkrjwSVlUK",
+            "security_questions": [],
+            "posts": []
+        },
+        "maria": {
+            "profpic": "",
+            "email": "MARIA@gmail.com",
+            "password": "$2y$10$Lfe6nPGr0zN9A.cnf49E4OhIdidZnW8RSs5vyxiZXHFiFcLh4hPKO",
+            "security_questions": [
+                {
+                    "question": "sino ako",
+                    "answer": "$2y$10$ZbpWNyan1MHx9c0mG0VC7e00UGDe99DeuoXWkSnv6mgp\/7Zb2Td0e"
+                }
+            ],
+            "posts": []
+        },
+        "yeesha": {
+            "profpic": "",
+            "email": "yeesha@gmail.com",
+            "password": "$2y$10$a\/G1I.yDUX48E4nYHbDFOuJ2OcG4mHIawV3RwPpE.u\/cWrO7nQd8K",
+            "security_questions": [
+                {
+                    "question": "maganda ka ba",
+                    "answer": "$2y$10$E\/2V1cvRFTQCIEcmrMGhTOVbNTPwC0K6HfSw1xfh22P7ZtIyIwfIS"
+                }
+            ],
+            "posts": []
+        }
+    }
+}
